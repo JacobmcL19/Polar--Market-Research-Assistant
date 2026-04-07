@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Polar | Automated Market Analyst</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar panel">
+        <div class="sidebar-header">
+          <div class="brand-mark">
+            <img src="./assets/polar-logo.png" alt="Polar logo" />
+          </div>
+          <div>
+            <p class="kicker">System Console</p>
+            <h1>Polar Market Research Assistant</h1>
+          </div>
+        </div>
+
+        <div class="live-status">
+          <span class="live-dot"></span>
+          <span>Live</span>
+        </div>
+
+        <section class="sidebar-section">
+          <div class="section-title-row">
+            <h2>Bring Your Own Key</h2>
+            <span class="chip chip-outline">Secure</span>
+          </div>
+          <label class="field-label" for="api-key">API Key</label>
+          <div class="input-shell">
+            <input id="api-key" type="password" value="sk-polar-demo-portfolio" />
+          </div>
+
+          <div class="toggle-row">
+            <div>
+              <strong>Mock Data Mode</strong>
+              <p>Portfolio View</p>
+            </div>
+            <button class="toggle is-on" type="button" aria-pressed="true">
+              <span></span>
+            </button>
+          </div>
+        </section>
+
+        <section class="sidebar-section">
+          <div class="section-title-row">
+            <h2>Pipeline Status Console</h2>
+            <span class="chip chip-green">Healthy</span>
+          </div>
+          <div class="terminal">
+            <div class="terminal-head">
+              <span class="terminal-dot"></span>
+              <span class="terminal-dot"></span>
+              <span class="terminal-dot"></span>
+              <span>orchestrator://polar-core</span>
+            </div>
+            <ul class="terminal-list" id="terminal-list"></ul>
+          </div>
+        </section>
+
+        <section class="sidebar-section compact-metrics">
+          <div class="metric-card">
+            <p>Sources Indexed</p>
+            <strong>14.8K</strong>
+          </div>
+          <div class="metric-card">
+            <p>Entities Parsed</p>
+            <strong>91.2K</strong>
+          </div>
+          <div class="metric-card">
+            <p>Jobs Running</p>
+            <strong>08</strong>
+          </div>
+          <div class="metric-card">
+            <p>Briefs Ready</p>
+            <strong>27</strong>
+          </div>
+        </section>
+      </aside>
+
+      <main class="workspace">
+        <section class="top-area">
+          <div class="topbar">
+            <div>
+              <p class="kicker">Portfolio Piece</p>
+              <h2>Automated market analyst UI for data engineering and LLM orchestration</h2>
+            </div>
+            <div class="topbar-actions">
+              <div class="summary-pill positive">Market Bias: Risk-On</div>
+              <div class="summary-pill neutral">Last Refresh: 08:14 ET</div>
+            </div>
+          </div>
+
+          <div class="overview-grid">
+            <section class="panel dashboard-panel">
+              <div class="section-title-row">
+                <div>
+                  <p class="kicker">Embedded Analytics</p>
+                  <h3>Power BI Integration Zone</h3>
+                </div>
+                <span class="chip chip-outline">Mock Embed</span>
+              </div>
+
+              <div class="dashboard-grid">
+                <div class="viz-card">
+                  <div class="viz-title-row">
+                    <h4>Sector Sentiment Heatmap</h4>
+                    <span>Bullish vs. Bearish</span>
+                  </div>
+                  <div class="heatmap" id="heatmap"></div>
+                </div>
+
+                <div class="viz-card">
+                  <div class="viz-title-row">
+                    <h4>Ticker Mention Frequency</h4>
+                    <span>NVDA rolling 14d</span>
+                  </div>
+                  <div class="line-chart-card">
+                    <svg id="mention-chart" viewBox="0 0 520 220" preserveAspectRatio="none"></svg>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="panel insights-panel">
+              <div class="section-title-row">
+                <div>
+                  <p class="kicker">Market Snapshot</p>
+                  <h3>Priority Catalyst Board</h3>
+                </div>
+                <span class="chip chip-green">4 elevated</span>
+              </div>
+
+              <div class="score-stack">
+                <article class="score-card positive">
+                  <div>
+                    <p>NVDA</p>
+                    <strong>92</strong>
+                  </div>
+                  <span>Model deployment demand</span>
+                </article>
+                <article class="score-card negative">
+                  <div>
+                    <p>TSLA</p>
+                    <strong>61</strong>
+                  </div>
+                  <span>Narrative overextension risk</span>
+                </article>
+                <article class="score-card positive">
+                  <div>
+                    <p>AMD</p>
+                    <strong>84</strong>
+                  </div>
+                  <span>Competitive readiness signal</span>
+                </article>
+              </div>
+
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Ticker</th>
+                      <th>Catalyst</th>
+                      <th>Source Count</th>
+                      <th>Confidence</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>NVDA</td>
+                      <td>Enterprise AI expansion</td>
+                      <td>18</td>
+                      <td class="text-positive">91</td>
+                    </tr>
+                    <tr>
+                      <td>AMD</td>
+                      <td>Product readiness acceleration</td>
+                      <td>13</td>
+                      <td class="text-positive">83</td>
+                    </tr>
+                    <tr>
+                      <td>PLTR</td>
+                      <td>Public sector deployment</td>
+                      <td>11</td>
+                      <td class="text-positive">86</td>
+                    </tr>
+                    <tr>
+                      <td>TSLA</td>
+                      <td>Sentiment divergence</td>
+                      <td>16</td>
+                      <td class="text-negative">78</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="bottom-area panel">
+          <div class="section-title-row">
+            <div>
+              <p class="kicker">Raw vs. Synthesized</p>
+              <h3>Unstructured ingestion transformed into tradeable outputs</h3>
+            </div>
+            <span class="chip chip-outline">Hover a synthesized card to inspect lineage</span>
+          </div>
+
+          <div class="lineage-board" id="lineage-board">
+            <svg class="lineage-overlay" id="lineage-overlay" aria-hidden="true"></svg>
+
+            <section class="feed-column">
+              <div class="column-header">
+                <h4>Unstructured Data Feed</h4>
+                <span>Raw source fragments</span>
+              </div>
+              <div class="raw-feed" id="raw-feed"></div>
+            </section>
+
+            <section class="feed-column">
+              <div class="column-header">
+                <h4>Actionable Output</h4>
+                <span>Synthesized by AI agents</span>
+              </div>
+              <div class="output-feed" id="output-feed"></div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
