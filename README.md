@@ -1,6 +1,6 @@
-# Claw
+# Polar - Market Research Assistant 
 
-Claw is a concept build for an autonomous research platform that crawls open-source market data and turns it into daily catalyst briefings for retail traders.
+Polar is a concept build for an autonomous research platform that crawls open-source market data and turns it into daily catalyst briefings for retail traders.
 
 ## What is in this repo
 
