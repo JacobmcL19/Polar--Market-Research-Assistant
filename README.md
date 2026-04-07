@@ -1,1 +1,1 @@
-# Polar--Market-Research-Assistant
+# Polar-Market-Research-Assistant
